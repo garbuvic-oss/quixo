@@ -16,7 +16,7 @@
                                         VerticalOptions="Start"
                                         Spacing="20">
 
-                        <Label Text="QUI&#10;XO." Style="{StaticResource TitleLabelStyle}" />
+                        <Label Text="QUI&#10;XO." Style="{StaticResource TitleLabelStyle}" CharacterSpacing="0" />
 
                         <BoxView Style="{StaticResource SmallDividerStyle}" />
 
